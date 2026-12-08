@@ -1,0 +1,138 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1978.5 1134.4" width="1978.5" height="1134.4" id="ma035c0__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge--thick .m-path,.mercat .m-edge--thick{stroke-width:2.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .m-group .m-shape{fill:var(--m-group-fill);stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-frame{fill:none;stroke:var(--m-group-stroke);stroke-width:1px}.mercat .m-group .m-header{fill:var(--m-group-hdr)}.mercat .m-group .m-label{fill:var(--m-group-text)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-group{font-size:12px;font-weight:600}.mercat .t-edge{font-size:11px;font-weight:400}.mercat .m-rt-bold{font-weight:700}.mercat .m-rt-regular{font-weight:400}</style>
+  <style data-mercat-style="theme-light">#ma035c0__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-group-fill:#f8f9fa;--m-group-stroke:#747775;--m-group-hdr:#f4f4f4;--m-group-text:#1f1f1f;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#ma035c0__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-group-fill:#2d2e30;--m-group-stroke:#8e918f;--m-group-hdr:#292929;--m-group-text:#e3e3e3;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <style data-mercat-style="type">#ma035c0__root .m-node .flowchart-divider,#ma035c0__root .m-group .flowchart-divider{fill:none;stroke:var(--m-node-stroke);stroke-width:1px}#ma035c0__root .m-group&gt;.m-shape{stroke:none}#ma035c0__root .m-group&gt;.m-header{fill:var(--m-group-hdr);stroke:none}#ma035c0__root .m-label.flowchart-subgraph-title{fill:var(--m-text-sec);font-size:12px;font-weight:600}</style>
+  <style data-mercat-style="diagram">#ma035c0__root #ma035c0__group__OT &gt; .m-shape,#ma035c0__root #ma035c0__group__OT &gt; .m-path{fill:#e3f2fd}#ma035c0__root #ma035c0__group__OT &gt; .m-frame{stroke:#1565c0;stroke-width:2px}#ma035c0__root #ma035c0__group__OT &gt; .m-header{fill:#e3f2fd}#ma035c0__root #ma035c0__group__OT &gt; .flowchart-divider{stroke:#1565c0;stroke-width:2px}#ma035c0__root #ma035c0__group__IT &gt; .m-shape,#ma035c0__root #ma035c0__group__IT &gt; .m-path{fill:#e8f5e9}#ma035c0__root #ma035c0__group__IT &gt; .m-frame{stroke:#2e7d32;stroke-width:2px}#ma035c0__root #ma035c0__group__IT &gt; .m-header{fill:#e8f5e9}#ma035c0__root #ma035c0__group__IT &gt; .flowchart-divider{stroke:#2e7d32;stroke-width:2px}#ma035c0__root #ma035c0__group__IA_5fOT &gt; .m-shape,#ma035c0__root #ma035c0__group__IA_5fOT &gt; .m-path{fill:#fff3e0}#ma035c0__root #ma035c0__group__IA_5fOT &gt; .m-frame{stroke:#ef6c00;stroke-width:2px}#ma035c0__root #ma035c0__group__IA_5fOT &gt; .m-header{fill:#fff3e0}#ma035c0__root #ma035c0__group__IA_5fOT &gt; .flowchart-divider{stroke:#ef6c00;stroke-width:2px}#ma035c0__root #ma035c0__group__IA_5fIT &gt; .m-shape,#ma035c0__root #ma035c0__group__IA_5fIT &gt; .m-path{fill:#f3e5f5}#ma035c0__root #ma035c0__group__IA_5fIT &gt; .m-frame{stroke:#7b1fa2;stroke-width:2px}#ma035c0__root #ma035c0__group__IA_5fIT &gt; .m-header{fill:#f3e5f5}#ma035c0__root #ma035c0__group__IA_5fIT &gt; .flowchart-divider{stroke:#7b1fa2;stroke-width:2px}#ma035c0__root.dark #ma035c0__group__OT &gt; .m-shape,#ma035c0__root.dark #ma035c0__group__OT &gt; .m-path{fill:#0f4166}#ma035c0__root.dark #ma035c0__group__OT &gt; .m-frame{stroke:#368ae9}#ma035c0__root.dark #ma035c0__group__OT &gt; .m-header{fill:#0f4166}#ma035c0__root.dark #ma035c0__group__OT &gt; .flowchart-divider{stroke:#368ae9;stroke-width:1px}#ma035c0__root.dark #ma035c0__group__IT &gt; .m-shape,#ma035c0__root.dark #ma035c0__group__IT &gt; .m-path{fill:#264f29}#ma035c0__root.dark #ma035c0__group__IT &gt; .m-frame{stroke:#45bb4b}#ma035c0__root.dark #ma035c0__group__IT &gt; .m-header{fill:#264f29}#ma035c0__root.dark #ma035c0__group__IT &gt; .flowchart-divider{stroke:#45bb4b;stroke-width:1px}#ma035c0__root.dark #ma035c0__group__IA_5fOT &gt; .m-shape,#ma035c0__root.dark #ma035c0__group__IA_5fOT &gt; .m-path{fill:#6d4609}#ma035c0__root.dark #ma035c0__group__IA_5fOT &gt; .m-frame{stroke:#ff9034}#ma035c0__root.dark #ma035c0__group__IA_5fOT &gt; .m-header{fill:#6d4609}#ma035c0__root.dark #ma035c0__group__IA_5fOT &gt; .flowchart-divider{stroke:#ff9034;stroke-width:1px}#ma035c0__root.dark #ma035c0__group__IA_5fIT &gt; .m-shape,#ma035c0__root.dark #ma035c0__group__IA_5fIT &gt; .m-path{fill:#4b2450}#ma035c0__root.dark #ma035c0__group__IA_5fIT &gt; .m-frame{stroke:#a937d9}#ma035c0__root.dark #ma035c0__group__IA_5fIT &gt; .m-header{fill:#4b2450}#ma035c0__root.dark #ma035c0__group__IA_5fIT &gt; .flowchart-divider{stroke:#a937d9;stroke-width:1px}</style>
+  <g class="mercat mercat-flowchart">
+    <defs>
+      <marker id="ma035c0__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+      <marker id="ma035c0__mk-arrow-s25" refX="12.2" refY="4.39" markerWidth="13.94" markerHeight="8.78" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 13.94 4.39 L 0 8.78 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g>
+      <g class="m-node m-group" id="ma035c0__group__OT" data-role="container">
+        <rect x="227.94" y="748.1" width="614.71" height="366.3" rx="6" ry="6" class="m-shape"/>
+        <path d="M 227.94 754.1 Q 227.94 748.1, 233.94 748.1 L 836.65 748.1 Q 842.65 748.1, 842.65 754.1 L 842.65 776.1 L 227.94 776.1 Z" class="m-header"/>
+        <line x1="227.94" y1="776.1" x2="842.65" y2="776.1" class="flowchart-divider"/>
+        <rect x="227.94" y="748.1" width="614.71" height="366.3" rx="6" ry="6" class="m-frame"/>
+        <text x="239.94" y="762.1" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Digitalización en Planta - OT Tecnología aplicada a la producción física</text>
+      </g>
+      <g class="m-node m-group" id="ma035c0__group__IT" data-role="container">
+        <rect x="267.4" y="261.8" width="535.78" height="366.3" rx="6" ry="6" class="m-shape"/>
+        <path d="M 267.4 267.8 Q 267.4 261.8, 273.4 261.8 L 797.18 261.8 Q 803.18 261.8, 803.18 267.8 L 803.18 289.8 L 267.4 289.8 Z" class="m-header"/>
+        <line x1="267.4" y1="289.8" x2="803.18" y2="289.8" class="flowchart-divider"/>
+        <rect x="267.4" y="261.8" width="535.78" height="366.3" rx="6" ry="6" class="m-frame"/>
+        <text x="279.4" y="275.8" class="m-label flowchart-subgraph-title t-group" text-anchor="start">Digitalización en Negocio - IT Tecnología aplicada a la gestión</text>
+      </g>
+      <g class="m-node m-group" id="ma035c0__group__IA_5fOT" data-role="container">
+        <rect x="1091.99" y="20" width="866.51" height="121.8" rx="6" ry="6" class="m-shape"/>
+        <path d="M 1091.99 26 Q 1091.99 20, 1097.99 20 L 1952.5 20 Q 1958.5 20, 1958.5 26 L 1958.5 48 L 1091.99 48 Z" class="m-header"/>
+        <line x1="1091.99" y1="48" x2="1958.5" y2="48" class="flowchart-divider"/>
+        <rect x="1091.99" y="20" width="866.51" height="121.8" rx="6" ry="6" class="m-frame"/>
+        <text x="1103.99" y="34" class="m-label flowchart-subgraph-title t-group" text-anchor="start">IA en Planta - Procesos Productivos</text>
+      </g>
+      <g class="m-node m-group" id="ma035c0__group__IA_5fIT" data-role="container">
+        <rect x="297.36" y="20" width="754.62" height="121.8" rx="6" ry="6" class="m-shape"/>
+        <path d="M 297.36 26 Q 297.36 20, 303.36 20 L 1045.99 20 Q 1051.99 20, 1051.99 26 L 1051.99 48 L 297.36 48 Z" class="m-header"/>
+        <line x1="297.36" y1="48" x2="1051.99" y2="48" class="flowchart-divider"/>
+        <rect x="297.36" y="20" width="754.62" height="121.8" rx="6" ry="6" class="m-frame"/>
+        <text x="309.36" y="34" class="m-label flowchart-subgraph-title t-group" text-anchor="start">IA en Negocio - Procesos de Gestión</text>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__Empresa__OT_5fFoco__0" data-role="connector">
+        <path d="M 103.12 99.35 L 103.12 171.8 Q 103.12 177.8, 109.12 177.8 L 132.68 177.8 Q 138.68 177.8, 138.68 183.8 L 138.68 474.95 Q 138.68 480.95, 144.68 480.95 L 529.29 480.95 Q 535.29 480.95, 535.29 486.95 L 535.29 746.75" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__Empresa__IT_5fFoco__0" data-role="connector">
+        <path d="M 174.24 99.35 L 174.24 171.8 Q 174.24 177.8, 180.24 177.8 L 529.29 177.8 Q 535.29 177.8, 535.29 183.8 L 535.29 260.45" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__IA3__OT_5fFoco__0" data-role="connector">
+        <path d="M 1826.41 141.8 L 1826.41 171.8 Q 1826.41 177.8, 1820.41 177.8 L 1531.24 177.8 Q 1525.24 177.8, 1525.24 183.8 L 1525.24 474.95 Q 1525.24 480.95, 1519.24 480.95 L 541.29 480.95 Q 535.29 480.95, 535.29 486.95 L 535.29 746.75" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__IA6__IT_5fFoco__0" data-role="connector">
+        <path d="M 906.9 141.8 L 906.9 171.8 Q 906.9 177.8, 900.9 177.8 L 541.29 177.8 Q 535.29 177.8, 535.29 183.8 L 535.29 260.45" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge m-edge--thick" id="ma035c0__edge__IT_5fObj__OT_5fFoco__0" data-role="connector">
+        <path d="M 535.29 629.84 L 535.29 746.36" class="m-path" marker-start="url(#ma035c0__mk-arrow-s25)" marker-end="url(#ma035c0__mk-arrow-s25)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__IT_5fFoco__IT_5fHerr__0" data-role="connector">
+        <path d="M 535.29 363.6 L 535.29 422.25" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__IT_5fHerr__IT_5fObj__0" data-role="connector">
+        <path d="M 535.29 477.4 L 535.29 536.05" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__OT_5fFoco__OT_5fHerr__0" data-role="connector">
+        <path d="M 535.29 849.9 L 535.29 908.55" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-edge" id="ma035c0__edge__OT_5fHerr__OT_5fObj__0" data-role="connector">
+        <path d="M 535.29 963.7 L 535.29 1022.35" class="m-path" marker-end="url(#ma035c0__mk-arrow)"/>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__Empresa" data-role="vertex">
+        <rect x="20" y="62.45" width="237.36" height="36.9" class="m-shape"/>
+        <text x="138.68" y="80.9" class="m-label t-label" text-anchor="middle"><tspan class="m-rt-bold">Estructura Digital de la Empresa</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IA4" data-role="vertex">
+        <rect x="317.36" y="68" width="211.87" height="53.8" class="m-shape"/>
+        <text x="423.3" y="94.9" class="m-label t-label" text-anchor="middle"><tspan x="423.3" dy="-8.45px" class="m-rt-bold">Previsión de la demanda:</tspan><tspan x="423.3" dy="16.9px" class="m-rt-regular">Estima cuánto se va a vender</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IA5" data-role="vertex">
+        <rect x="569.23" y="68" width="172.58" height="53.8" class="m-shape"/>
+        <text x="655.53" y="94.9" class="m-label t-label" text-anchor="middle"><tspan x="655.53" dy="-8.45px" class="m-rt-bold">Asistentes virtuales:</tspan><tspan x="655.53" dy="16.9px" class="m-rt-regular">Responden dudas 24/7</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IA6" data-role="vertex">
+        <rect x="781.82" y="68" width="250.17" height="53.8" class="m-shape"/>
+        <text x="906.9" y="94.9" class="m-label t-label" text-anchor="middle"><tspan x="906.9" dy="-8.45px" class="m-rt-bold">IA generativa:</tspan><tspan x="906.9" dy="16.9px" class="m-rt-regular">Crea informes, diseños y campañas</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IA1" data-role="vertex">
+        <rect x="1111.99" y="68" width="250.05" height="53.8" class="m-shape"/>
+        <text x="1237.01" y="94.9" class="m-label t-label" text-anchor="middle"><tspan x="1237.01" dy="-8.45px" class="m-rt-bold">Visión artificial:</tspan><tspan x="1237.01" dy="16.9px" class="m-rt-regular">Detecta defectos automáticamente</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IA2" data-role="vertex">
+        <rect x="1402.04" y="68" width="272.29" height="53.8" class="m-shape"/>
+        <text x="1538.18" y="94.9" class="m-label t-label" text-anchor="middle"><tspan x="1538.18" dy="-8.45px" class="m-rt-bold">Mantenimiento predictivo:</tspan><tspan x="1538.18" dy="16.9px" class="m-rt-regular">Anticipa averías con datos de sensores</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IA3" data-role="vertex">
+        <rect x="1714.33" y="68" width="224.17" height="53.8" class="m-shape"/>
+        <text x="1826.41" y="94.9" class="m-label t-label" text-anchor="middle"><tspan x="1826.41" dy="-8.45px" class="m-rt-bold">Gemelos digitales:</tspan><tspan x="1826.41" dy="16.9px" class="m-rt-regular">Simulan la fábrica sin detenerla</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IT_5fFoco" data-role="vertex">
+        <rect x="411.77" y="309.8" width="247.04" height="53.8" class="m-shape"/>
+        <text x="535.29" y="336.7" class="m-label t-label" text-anchor="middle"><tspan x="535.29" dy="-8.45px" class="m-rt-bold">Se centra en:</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">Datos, clientes, finanzas y logística</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IT_5fHerr" data-role="vertex">
+        <rect x="399.9" y="423.6" width="270.77" height="53.8" class="m-shape"/>
+        <text x="535.29" y="450.5" class="m-label t-label" text-anchor="middle"><tspan x="535.29" dy="-8.45px" class="m-rt-bold">Herramientas:</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">ERP, CRM, comercio electrónico, nube</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__IT_5fObj" data-role="vertex">
+        <rect x="407.51" y="537.4" width="255.56" height="70.7" class="m-shape"/>
+        <text x="535.29" y="572.75" class="m-label t-label" text-anchor="middle"><tspan x="535.29" dy="-16.9px" class="m-rt-bold">Objetivo y Prioridad:</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">Decidir mejor y atender al cliente</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">Protección y disponibilidad de datos</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__OT_5fFoco" data-role="vertex">
+        <rect x="397.76" y="796.1" width="275.06" height="53.8" class="m-shape"/>
+        <text x="535.29" y="823" class="m-label t-label" text-anchor="middle"><tspan x="535.29" dy="-8.45px" class="m-rt-bold">Se centra en:</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">Máquinas, sensores y líneas de montaje</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__OT_5fHerr" data-role="vertex">
+        <rect x="425.57" y="909.9" width="219.44" height="53.8" class="m-shape"/>
+        <text x="535.29" y="936.8" class="m-label t-label" text-anchor="middle"><tspan x="535.29" dy="-8.45px" class="m-rt-bold">Herramientas:</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">PLC, SCADA, IoT, robots, MES</tspan></text>
+      </g>
+      <g class="m-node m-node--rect" id="ma035c0__node__OT_5fObj" data-role="vertex">
+        <rect x="398.81" y="1023.7" width="272.96" height="70.7" class="m-shape"/>
+        <text x="535.29" y="1059.05" class="m-label t-label" text-anchor="middle"><tspan x="535.29" dy="-16.9px" class="m-rt-bold">Objetivo y Prioridad:</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">Producir mejor con menos fallos</tspan><tspan x="535.29" dy="16.9px" class="m-rt-regular">Seguridad y continuidad en tiempo real</tspan></text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="1762.88" y="148.65" width="127.06" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="1826.41" y="159.8" class="m-label t-edge" text-anchor="middle">Optimiza y automatiza</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="826.79" y="148.65" width="160.23" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+        <text x="906.9" y="159.8" class="m-label t-edge" text-anchor="middle">Potencia decisiones y ventas</text>
+      </g>
+      <g class="m-edge-label">
+        <rect x="441.75" y="662.65" width="187.09" height="50.9" rx="2" ry="2" class="m-pill-bg"/>
+        <text x="535.29" y="688.1" class="m-label t-edge" text-anchor="middle"><tspan x="535.29" dy="-14.3px" class="m-rt-bold">Conexión IT + OT:</tspan><tspan x="535.29" dy="14.3px" class="m-rt-regular">Si suben los pedidos en IT,</tspan><tspan x="535.29" dy="14.3px" class="m-rt-regular">se replanifica la producción en OT</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
